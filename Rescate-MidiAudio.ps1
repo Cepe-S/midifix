@@ -139,7 +139,7 @@ function Stop-BlockedProcesses {
                     Write-Log "  -> Cerrado: $label" "OK" Green
                 }
                 catch {
-                    Write-Log "  [!] No se pudo cerrar $label: $($_.Exception.Message)" "WARN" Magenta
+                    Write-Log "  [!] No se pudo cerrar $($label): $($_.Exception.Message)" "WARN" Magenta
                 }
             }
         }
@@ -256,7 +256,7 @@ function Repair-MultimediaServices {
                     continue
                 }
                 catch {
-                    Write-Log "  [!] No se pudo reiniciar $serviceName: $($_.Exception.Message)" "WARN" Magenta
+                    Write-Log "  [!] No se pudo reiniciar $($serviceName): $($_.Exception.Message)" "WARN" Magenta
                 }
             }
         }
@@ -269,7 +269,7 @@ function Repair-MultimediaServices {
                     Write-Log "  -> Iniciado: $serviceName ($($service.Status))" "OK" Green
                 }
                 catch {
-                    Write-Log "  [!] No se pudo iniciar $serviceName: $($_.Exception.Message)" "WARN" Magenta
+                    Write-Log "  [!] No se pudo iniciar $($serviceName): $($_.Exception.Message)" "WARN" Magenta
                 }
             }
         }
